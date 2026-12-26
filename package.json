@@ -1,0 +1,32 @@
+{
+  "name": "twiggy-genie-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Twiggy Genie: Order Food from Any AI Assistant, Over MCP (India AI Open Round 2)",
+  "workspaces": [
+    "shared",
+    "backend",
+    "mcp-server",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=backend",
+    "dev:mcp": "npm run dev --workspace=mcp-server",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "build": "npm run build --workspaces --if-present",
+    "build:shared": "npm run build --workspace=shared",
+    "build:backend": "npm run build --workspace=backend",
+    "build:mcp": "npm run build --workspace=mcp-server",
+    "build:frontend": "npm run build --workspace=frontend",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "allowScripts": {
+    "esbuild@0.21.5": true
+  }
+}

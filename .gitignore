@@ -1,0 +1,58 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing & coverage
+coverage/
+.vitest/
+junit.xml
+
+# Runtime / temp files
+tmp/
+temp/
+*.tmp
+*.pid
+
+# Competition datasets (keep README/notes tracked, ignore raw large data dumps)
+data/*
+!data/README.md
+!data/.gitkeep
+
+# SQLite local database files
+storage/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+
+# IDE & OS files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
